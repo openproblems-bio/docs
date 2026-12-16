@@ -8,7 +8,7 @@ engine: knitr
 To start contributing to OpenProblems, you need to have the following software installed:
 
 * Bash (>= 3.2)
-* Java Development Kit (>= 11)
+* Java Development Kit (>= 17)
 * Docker
 * Viash (>= 0.9.0)
 * Nextflow (>= 21.04)
@@ -84,7 +84,8 @@ bash --version
 
 ## Step 2: install Java
 
-You will need Oracle Java >=11 or OpenJDK >=11 to be installed.
+You will need Oracle Java >=17 or OpenJDK >=17 to be installed. This is the minimum required by
+current versions of Nextflow.
 
 ::: {.panel-tabset group="os"}
 ## Debian/Ubuntu
@@ -93,7 +94,7 @@ Run the following commands:
 
 ```bash
 sudo apt-get update
-sudo apt-get install openjdk-11-jdk
+sudo apt-get install openjdk-17-jdk
 ```
 
 
@@ -102,7 +103,7 @@ sudo apt-get install openjdk-11-jdk
 Run the following command:
 
 ```bash
-sudo yum install java-11-openjdk-devel
+sudo yum install java-17-openjdk-devel
 ```
 
 ## Arch
@@ -110,7 +111,7 @@ sudo yum install java-11-openjdk-devel
 Run the following command:
 
 ```bash
-sudo pacman -S jdk11-openjdk
+sudo pacman -S jdk17-openjdk
 ```
 
 ## macOS
@@ -121,10 +122,10 @@ If haven't done so already, first install Homebrew:
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ```
 
-Next, install Java 11 by running:
+Next, install Java 17 by running:
 
 ```bash
-brew install openjdk@11
+brew install openjdk@17
 ```
 
 
@@ -135,13 +136,13 @@ Open Ubuntu in WSL and run the following commands:
 
 ```bash
 sudo apt-get update
-sudo apt-get install openjdk-11-jdk
+sudo apt-get install openjdk-17-jdk
 ```
 
 :::
 
 
-Verify that you have Java version 11 or higher.
+Verify that you have Java version 17 or higher.
 
 ```bash
 java -version
